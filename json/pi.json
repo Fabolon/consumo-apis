@@ -1,0 +1,14 @@
+[
+    {
+        "id" : 1,
+        "nombre" : "Fabo Noguera",  
+        "edad" : 25,
+        "direccion" : {
+            "Ciudad" : "Medellin",
+            "pais"  :" Colombia"
+        },
+
+        "hobbies" : ["dibujar", "senderismo", "leer"],
+        "esCasado" : false 
+    }
+]

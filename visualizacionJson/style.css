@@ -1,0 +1,85 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo y tipografía */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Encabezado */
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px 0;
+  margin-bottom: 20px;
+  top: auto;
+  z-index: 1000;
+}
+
+/* Botones */
+.botones {
+  margin-bottom: 20px;
+}
+
+button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Contenedor de películas */
+#informacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#informacion div {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+#informacion img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Sección JSON personal */
+#descripcion {
+  margin-top: 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 10px;
+  background: #2c3e50;
+  color: white;
+}
